@@ -1,0 +1,12 @@
+﻿metric,score
+Exact Match,0.010
+Fuzzy Match,0.6925
+Corpus BLEU,0.2246
+ROUGE-1,0.3898
+ROUGE-2,0.2836
+ROUGE-L,0.3612
+Token F1,0.3898
+BERT Precision,0.7532
+BERT Recall,0.7902
+BERT F1,0.7698
+Truncated Outputs,29.0
